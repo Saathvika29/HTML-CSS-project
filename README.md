@@ -1,1 +1,1 @@
-# HTML-CSS-project
+# practice-project
