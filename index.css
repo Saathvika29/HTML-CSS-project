@@ -1,0 +1,158 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px;
+    height: 70px;
+    width: 100vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    
+}
+ ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    font-size: 20px;
+    color: blue;
+    font-weight: 550;
+}
+#logo{
+    color: black;
+    font-size: 30px;
+    font-weight: bold;
+}
+a{
+    text-decoration: none;
+}
+.hero{
+    padding: 20px 20px 10px 20px;
+    background-color: rgb(237, 232, 232);
+    height: 150px;
+    width: 100vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.hero h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.hero p{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+button{
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 5px;
+    background-color: rgb(35, 140, 225);
+    color: white;
+    border-style: none;
+    font-weight: bold;
+}
+.about{
+    display: flex;
+    width: 100vh;
+    padding: 20px 20px 10px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    align-items: center;
+    justify-content: space-around;
+}
+img{
+    height: 300px;
+    border-radius: 50%;
+    width: 40vh;
+}
+#about-text{
+    padding: 30px;
+}
+#about-text h2{
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+#about-text p{
+    font-size: 20px;
+}
+h2{
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.projects{
+    display: flex;
+    height: 200px;
+    width: 100vw;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0px;
+}
+.project-card1{
+    height: 200px;
+    width: 300px;
+    background-color: rgb(212, 206, 206);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 10px;
+}
+.project-card1 p{
+    font-size: 15px;
+    padding:5px;
+}
+.project-card2{
+    height: 200px;
+    width: 300px;
+    background-color: rgb(212, 206, 206); 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 10px;
+
+}
+.project-card2 p{
+    padding: 5px;
+    font-size: 15px;
+}
+.project-card3{
+    height: 200px;
+    width: 300px;
+    background-color:  rgb(212, 206, 206);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 10px;
+
+}
+.project-card3 p{
+    font-size: 15px;
+    padding: 5px;
+}
+.contact{
+    height: 50px;
+    width: 100vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.footer-bottom{
+    text-align: center;
+}
+
+
